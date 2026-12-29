@@ -2,7 +2,7 @@
 
 A 68-point face landmark detector in **4070 bytes of Python, weights included**. It needs only NumPy. There is no neural net and no gradient descent.
 
-There are also 1 KB and 16 KB versions. All three were written by a coding agent (Claude Opus 5.6), following the idea in Jiayi Weng's [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/).
+There are also 1 KB and 16 KB versions. All three follow the idea in Jiayi Weng's [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/).
 
 ![Error against total size](error_vs_size.svg)
 

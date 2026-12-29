@@ -32,7 +32,7 @@ pre{background:var(--sub);border-radius:10px;padding:14px 16px;overflow:auto;fon
 
 <h2>How it works</h2>
 <p>Start from an average face and correct it four times. Each round straightens the face, measures edge strength in 8 directions, reads those values at the current 68 points, and multiplies them by a table of small integers to get the next move. The tables are solved directly with least squares, then rounded one number at a time to save bytes.</p>
-<p>The program was written by a coding agent that looked at its own failures, changed the structure of the code, and measured again. These changes helped most. They were measured on a development split, and sizes are not exactly equal between rows.</p>
+<p>The program improved by looking at where it failed, changing the structure of the code, and measuring again. These changes helped most. They were measured on a development split, and sizes are not exactly equal between rows.</p>
 <div class="scroll"><table><tr><th>Change</th><th>Before</th><th>After</th></tr>
 <tr><td>Read edges in 8 directions instead of raw pixels (uncompressed)</td><td>9.5%</td><td>7.5%</td></tr>
 <tr><td>Use a 128 × 128 edge map instead of 64 × 64 (about 3 KB)</td><td>7.49%</td><td>6.60%</td></tr>
