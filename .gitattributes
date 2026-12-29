@@ -1,0 +1,4 @@
+# These files hold raw weight bytes: never touch line endings or encoding.
+face1k.py -text
+face4k.py -text
+face16k.py -text
